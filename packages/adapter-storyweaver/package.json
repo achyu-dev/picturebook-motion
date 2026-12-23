@@ -1,0 +1,31 @@
+{
+  "name": "@picturebook-motion/adapter-storyweaver",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Maps StoryWeaver story data to the picturebook-motion page schema.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/achyu-dev/picturebook-motion.git",
+    "directory": "packages/adapter-storyweaver"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "scripts": {
+    "build": "tsc -b"
+  },
+  "dependencies": {
+    "@picturebook-motion/core": "workspace:^"
+  }
+}

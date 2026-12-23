@@ -1,0 +1,28 @@
+{
+  "name": "@picturebook-motion/core",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Framework-agnostic layout classifier, rule engine and animation planner for illustrated pages.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/achyu-dev/picturebook-motion.git",
+    "directory": "packages/core"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "scripts": {
+    "build": "tsc -b"
+  }
+}

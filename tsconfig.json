@@ -1,0 +1,23 @@
+{
+  "files": [],
+  "references": [
+    {
+      "path": "packages/core"
+    },
+    {
+      "path": "packages/vanilla"
+    },
+    {
+      "path": "packages/react"
+    },
+    {
+      "path": "packages/adapter-storyweaver"
+    },
+    {
+      "path": "apps/demo"
+    },
+    {
+      "path": "apps/playground"
+    }
+  ]
+}
