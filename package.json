@@ -1,0 +1,29 @@
+{
+  "name": "picturebook-motion-workspace",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Rule-based animation engine that brings illustrated picture-book pages to life on mobile.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/achyu-dev/picturebook-motion.git"
+  },
+  "packageManager": "pnpm@12.28.0",
+  "engines": {
+    "node": ">=22.12.0",
+    "pnpm": ">=12.28.0"
+  },
+  "scripts": {
+    "dev": "pnpm build:packages && pnpm run \"/^dev:/\"",
+    "dev:packages": "tsc -b --watch --preserveWatchOutput",
+    "dev:demo": "pnpm --filter demo dev",
+    "dev:playground": "pnpm --filter playground dev",
+    "build": "pnpm typecheck && pnpm -r --filter \"./apps/*\" build",
+    "build:packages": "pnpm -r --filter \"./packages/*\" build",
+    "typecheck": "tsc -b"
+  },
+  "devDependencies": {
+    "typescript": "~6.0.3"
+  }
+}
