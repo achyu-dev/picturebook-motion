@@ -1,0 +1,10 @@
+dist/
+coverage/
+pnpm-lock.yaml
+
+# Copy of the original plan, kept as written
+docs/PLAN.md
+
+# Third-party skills keep their own formatting
+.claude/skills/
+.agent/skills/

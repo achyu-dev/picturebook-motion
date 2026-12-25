@@ -1,8 +1,6 @@
 {
   "extends": "../../tsconfig.package.json",
-  "include": [
-    "src"
-  ],
+  "include": ["src"],
   "references": [
     {
       "path": "../core"

@@ -18,6 +18,18 @@
     },
     {
       "path": "apps/playground"
+    },
+    {
+      "path": "packages/core/test"
+    },
+    {
+      "path": "packages/vanilla/test"
+    },
+    {
+      "path": "packages/react/test"
+    },
+    {
+      "path": "packages/adapter-storyweaver/test"
     }
   ]
 }
