@@ -58,4 +58,6 @@ These are never traded away for a nicer effect:
 
 ## Skills
 
-Project skills live in `.claude/skills/`, with an identical copy in `.agent/skills/`.
+Project skills live in `.claude/skills/<name>/SKILL.md`, with an identical copy in `.agent/skills/`. Edit the first, then run `pnpm skills:sync`; CI fails if they differ. There are none yet: issue #9 adds the first two, `storyweaver-templates` and `motion-guardrails`.
+
+[docs/third-party-skills.md](docs/third-party-skills.md) explains why no third-party skills are installed.
