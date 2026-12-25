@@ -47,4 +47,4 @@ These are general practices, described in our own words. No text or code was cop
 
 ## Adding a skill later
 
-Put it in `.claude/skills/<name>/SKILL.md`, run `pnpm skills:sync`, and commit both folders. A third-party skill also needs its license text and source link in its own folder. CI fails if `.agent/skills/` differs.
+Put it in `.agents/skills/<name>/SKILL.md` and list it in `AGENTS.md`. `.claude/skills` links to that folder, so there is only one copy. A third-party skill also needs its license text and source link in its own folder.

@@ -27,8 +27,6 @@
     "format:check": "prettier --check .",
     "test": "vitest run",
     "test:coverage": "vitest run --coverage",
-    "skills:sync": "node scripts/sync-skills.js",
-    "skills:check": "node scripts/sync-skills.js --check",
     "prepare": "husky"
   },
   "devDependencies": {

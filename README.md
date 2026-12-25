@@ -15,7 +15,7 @@ Rule-based animation engine that brings illustrated picture-book pages to life o
 
 ## Contributing
 
-See [CONTRIBUTING.md](.github/CONTRIBUTING.md) for setup, commands and folder layout.
+See [CONTRIBUTING.md](.github/CONTRIBUTING.md) for setup, project layout and how to propose a change.
 
 ## Project plan
 

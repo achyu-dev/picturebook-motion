@@ -58,6 +58,14 @@ These are never traded away for a nicer effect:
 
 ## Skills
 
-Project skills live in `.claude/skills/<name>/SKILL.md`, with an identical copy in `.agent/skills/`. Edit the first, then run `pnpm skills:sync`; CI fails if they differ. There are none yet: issue #9 adds the first two, `storyweaver-templates` and `motion-guardrails`.
+Skills live in `.agents/skills/<name>/SKILL.md`. `.claude/skills` is a link to the same folder.
+
+| Skill                                                          | Use it                                                 |
+| -------------------------------------------------------------- | ------------------------------------------------------ |
+| [run-checks](.agents/skills/run-checks/SKILL.md)               | Before a commit or pull request, or to verify a branch |
+| [review-change](.agents/skills/review-change/SKILL.md)         | Before opening a pull request, or to review one        |
+| [open-pull-request](.agents/skills/open-pull-request/SKILL.md) | As the last step of a change                           |
+
+Issue #9 adds `storyweaver-templates` and `motion-guardrails`. Issue #29 adds `rule-authoring` and `product-adapter`.
 
 [docs/third-party-skills.md](docs/third-party-skills.md) explains why no third-party skills are installed.

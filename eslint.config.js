@@ -6,7 +6,7 @@ import { coreBoundaries } from './scripts/eslint/core-boundaries.js';
 
 export default tseslint.config(
   {
-    ignores: ['**/dist/', '**/coverage/', '**/node_modules/', '.claude/skills/', '.agent/skills/'],
+    ignores: ['**/dist/', '**/coverage/', '**/node_modules/'],
   },
   { linterOptions: { reportUnusedDisableDirectives: 'error' } },
   js.configs.recommended,

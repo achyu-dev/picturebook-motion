@@ -24,7 +24,6 @@ jobs:
       - uses: ./.github/actions/setup
       - run: pnpm lint
       - run: pnpm format:check
-      - run: pnpm skills:check
 
   typecheck:
     name: Typecheck

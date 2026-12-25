@@ -1,0 +1,34 @@
+name: ✨ Feature request
+description: Suggest an effect, a rule, an adapter or another improvement
+labels: ['enhancement']
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: 📌 What would you like?
+      placeholder: A gentle fade between two text-only pages.
+    validations:
+      required: true
+
+  - type: textarea
+    id: motivation
+    attributes:
+      label: 💡 Why does it help readers or adopters?
+      description: Motion should support the story and never compete with the text.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 🧩 How could it work?
+      description: Optional. Rules must apply to any story, with no story-specific code.
+
+  - type: checkboxes
+    id: guardrails
+    attributes:
+      label: 🛡️ Guardrails
+      options:
+        - label: Text stays still and readable
+        - label: It has a sensible result when motion is turned off
+        - label: It works for any story, not only one

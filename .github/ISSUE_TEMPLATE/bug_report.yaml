@@ -1,0 +1,73 @@
+name: 🐛 Bug report
+description: Something is broken, looks wrong, or distracts from reading
+labels: ['bug']
+body:
+  - type: textarea
+    id: actual
+    attributes:
+      label: ❌ What happened?
+      description: Add a screenshot or a short recording if it is something you can see.
+      placeholder: The picture keeps zooming after I turn motion off.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: ✅ What did you expect?
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: 📋 Steps to reproduce
+      placeholder: |
+        1. Open the demo and choose a story
+        2. Go to page 3
+        3. Turn motion off
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: 📁 Area
+      multiple: true
+      options:
+        - Layout detection or animation rules (core)
+        - Animation player (vanilla)
+        - React components
+        - StoryWeaver adapter
+        - Demo or playground
+        - Documentation or tooling
+        - Not sure
+    validations:
+      required: true
+
+  - type: input
+    id: story
+    attributes:
+      label: 📖 Story and page
+      description: If it happens in a story, which one?
+      placeholder: 680742 City Sight, page 3
+
+  - type: input
+    id: environment
+    attributes:
+      label: 📱 Device and browser
+      placeholder: Pixel 7, Android 16, Chrome 143, reduced motion off
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: 📦 Version or commit
+      placeholder: 1ddb867
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: 📜 Console output
+      render: shell
