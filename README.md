@@ -27,6 +27,10 @@ pnpm test       # or test:coverage
 pnpm build
 ```
 
+`pnpm install` also sets up git hooks. They check staged files with ESLint and Prettier, and commit
+messages against [Conventional Commits](https://www.conventionalcommits.org). They report problems
+but never change your files; run `pnpm format` to fix formatting.
+
 | Folder                         | Contents                                                                |
 | ------------------------------ | ----------------------------------------------------------------------- |
 | `packages/core`                | Layout classifier, rule engine and animation planner. No React, no DOM. |
