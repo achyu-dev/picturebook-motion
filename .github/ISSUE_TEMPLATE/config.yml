@@ -1,0 +1,9 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 🗺️ Project plan and progress
+    url: https://github.com/achyu-dev/picturebook-motion/issues/1
+    about: See what is planned and what is already being worked on.
+
+  - name: 🔐 Report a security problem
+    url: https://github.com/achyu-dev/picturebook-motion/security/advisories/new
+    about: Report vulnerabilities privately, not in a public issue.

@@ -1,0 +1,6 @@
+dist/
+coverage/
+pnpm-lock.yaml
+
+# Copy of the original plan, kept as written
+docs/PLAN.md

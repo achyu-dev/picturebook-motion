@@ -13,25 +13,9 @@ Rule-based animation engine that brings illustrated picture-book pages to life o
 - Keep text still and readable, and respect reduced-motion settings.
 - Work with other picture-book products through small adapters.
 
-## Development
+## Contributing
 
-Needs Node 22.12 or later and pnpm 12.28 or later.
-
-```sh
-pnpm install
-pnpm dev        # demo on :5173, playground on :5174
-pnpm typecheck
-pnpm build
-```
-
-| Folder | Contents |
-|---|---|
-| `packages/core` | Layout classifier, rule engine and animation planner. No React, no DOM. |
-| `packages/vanilla` | DOM animation player and `mount()` API |
-| `packages/react` | React components |
-| `packages/adapter-storyweaver` | StoryWeaver data mapping and template preset |
-| `apps/demo` | Mobile-first reader prototype |
-| `apps/playground` | Rule tuning and debug overlay |
+See [CONTRIBUTING.md](.github/CONTRIBUTING.md) for setup, project layout and how to propose a change.
 
 ## Project plan
 
