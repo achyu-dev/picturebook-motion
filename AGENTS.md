@@ -2,7 +2,7 @@
 
 picturebook-motion decides, per page, whether and how to animate an illustrated picture book. It uses shared rules and has no per-story code. StoryWeaver's reader is the first consumer, not the only one.
 
-The full scope and architecture are in [docs/PLAN.md](docs/PLAN.md). Work is tracked in [issue #1](https://github.com/achyu-dev/picturebook-motion/issues/1).
+The full scope and architecture are in [docs/PLAN.md](docs/PLAN.md). How StoryWeaver builds its pages is in [docs/storyweaver-pages.md](docs/storyweaver-pages.md). Work is tracked in [issue #1](https://github.com/achyu-dev/picturebook-motion/issues/1).
 
 ## Commands
 
@@ -60,12 +60,14 @@ These are never traded away for a nicer effect:
 
 Skills live in `.agents/skills/<name>/SKILL.md`. `.claude/skills` is a link to the same folder.
 
-| Skill                                                          | Use it                                                 |
-| -------------------------------------------------------------- | ------------------------------------------------------ |
-| [run-checks](.agents/skills/run-checks/SKILL.md)               | Before a commit or pull request, or to verify a branch |
-| [review-change](.agents/skills/review-change/SKILL.md)         | Before opening a pull request, or to review one        |
-| [open-pull-request](.agents/skills/open-pull-request/SKILL.md) | As the last step of a change                           |
+| Skill                                                                  | Use it                                                  |
+| ---------------------------------------------------------------------- | ------------------------------------------------------- |
+| [run-checks](.agents/skills/run-checks/SKILL.md)                       | Before a commit or pull request, or to verify a branch  |
+| [review-change](.agents/skills/review-change/SKILL.md)                 | Before opening a pull request, or to review one         |
+| [open-pull-request](.agents/skills/open-pull-request/SKILL.md)         | As the last step of a change                            |
+| [storyweaver-templates](.agents/skills/storyweaver-templates/SKILL.md) | For the StoryWeaver adapter, capture script or fixtures |
+| [motion-guardrails](.agents/skills/motion-guardrails/SKILL.md)         | When adding, changing or reviewing motion               |
 
-Issue #9 adds `storyweaver-templates` and `motion-guardrails`. Issue #29 adds `rule-authoring` and `product-adapter`.
+Issue #29 adds `rule-authoring` and `product-adapter`.
 
 [docs/third-party-skills.md](docs/third-party-skills.md) explains why no third-party skills are installed.
